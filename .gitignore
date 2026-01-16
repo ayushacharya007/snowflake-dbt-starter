@@ -1,0 +1,33 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Environment variables and secrets
+.env
+*.p8
+*.pub
+profiles.yml
+demo_dbt/profiles.yml
+
+# dbt specific
+demo_dbt/target/
+demo_dbt/dbt_packages/
+demo_dbt/logs/
+demo_dbt/dbt_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
